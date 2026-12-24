@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>天府烤卤招商体系与高质量发展规划汇报</title>
-<meta name="description" content="天府烤卤招商体系与高质量发展规划汇报：稳扎稳打，量质平衡。">
+<title>天府烤卤招商体系与稳步发展规划汇报</title>
+<meta name="description" content="天府烤卤招商体系与稳步发展规划汇报：稳扎稳打，量质平衡。">
 <style>
 /* ==========================================================================
    天府烤卤 V3 视觉令牌系统 · 轻量交互咨询风 + 大屏舒展看板
@@ -413,6 +413,14 @@ svg text { font-family: var(--font-sans); }
   font-size: clamp(15px, 1.24vw, 18px);
   line-height: 1.55;
 }
+.quote-hl {
+  background: #FBF2D8;
+  color: var(--brand-primary);
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 2px;
+  border-bottom: 2px solid var(--brand-gold);
+}
 @media (min-width: 1280px) {
   .cover-quote .quote-text {
     white-space: nowrap;
@@ -533,112 +541,8 @@ svg text { font-family: var(--font-sans); }
 }
 
 /* ==========================================================================
-   板块 1 · 一、照镜子，看自己来时的路
+   招商业务理解三联卡 · 实战印证细条 · 轻量职业成长轨迹
    ========================================================================== */
-.track-stage {
-  padding: 28px 26px 26px;
-  background: var(--p-gray-50);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-}
-.track-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 12px;
-}
-.track-node {
-  padding: 20px 14px;
-  background: var(--p-white);
-  border: 1px solid var(--border-subtle);
-  border-top: 4px solid var(--brand-primary);
-  border-radius: var(--radius-sm);
-  text-align: center;
-}
-.track-node:nth-child(even) {
-  border-top-color: var(--brand-gold);
-}
-.track-title {
-  font-size: 17.5px;
-  font-weight: 800;
-  color: var(--text-main);
-  line-height: 1.4;
-}
-
-.brand-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-}
-.brand-card {
-  width: 100%;
-  text-align: left;
-  background: var(--p-white);
-  border: 1px solid var(--border-gold);
-  border-left: 5px solid var(--brand-primary);
-  border-radius: var(--radius-sm);
-  padding: 30px 32px;
-  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease), background 0.2s var(--ease);
-}
-.brand-card:hover {
-  border-color: var(--brand-primary);
-  box-shadow: var(--shadow-hover);
-}
-.brand-card[aria-expanded="true"] {
-  background: #FFFDFB;
-  border-color: var(--brand-primary);
-  box-shadow: var(--shadow-hover);
-}
-.brand-card-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-.brand-card-name {
-  font-size: 23px;
-  font-weight: 800;
-  color: var(--text-main);
-}
-.brand-toggle-icon {
-  width: 28px;
-  height: 28px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 22px;
-  font-weight: 400;
-  color: var(--brand-gold-deep);
-  border: 1px solid var(--border-gold);
-  border-radius: var(--radius-sm);
-  flex: none;
-  line-height: 1;
-}
-.brand-card[aria-expanded="true"] .brand-toggle-icon {
-  background: var(--brand-primary);
-  border-color: var(--brand-primary);
-  color: var(--p-white);
-}
-.brand-card-summary {
-  font-size: 17px;
-  color: var(--text-body);
-  line-height: 1.72;
-}
-.brand-card-detail {
-  display: none;
-  margin-top: 18px;
-  padding-top: 16px;
-  border-top: 1.5px solid var(--p-gold-300);
-  font-size: 16.5px;
-  font-weight: 700;
-  color: var(--brand-deep);
-  line-height: 1.65;
-}
-.brand-card[aria-expanded="true"] .brand-card-detail {
-  display: block;
-}
-
 .bottomline-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -662,6 +566,149 @@ svg text { font-family: var(--font-sans); }
   font-size: 16.5px;
   color: var(--text-body);
   line-height: 1.72;
+}
+
+/* 实战印证横向细条（轻于正文卡片，左侧纯文字引导词 + 深红品牌名 + 右侧经历与核心方法） */
+.proof-strip {
+  margin-top: 20px;
+  padding: 13px 20px;
+  background: #FAFBFD;
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--brand-primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: baseline;
+  gap: 8px 14px;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: var(--text-body);
+}
+.triforce-stage .proof-strip {
+  background: var(--p-white);
+}
+.proof-kicker {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.proof-brand {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--brand-deep);
+  white-space: nowrap;
+  padding-right: 14px;
+  border-right: 1px solid var(--border-subtle);
+}
+.proof-body {
+  min-width: 0;
+  color: var(--text-body);
+}
+.proof-method {
+  margin-left: 8px;
+  color: var(--text-main);
+}
+.proof-method strong {
+  color: var(--brand-deep);
+  font-weight: 700;
+}
+
+/* 第五章轻量子区块 · 从一线到管理（不抢 90 天轨道主角位） */
+.career-subblock {
+  margin-top: 0;
+  margin-bottom: 32px;
+  padding-bottom: 26px;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+.career-heading {
+  font-size: clamp(19px, 1.5vw, 21px);
+  border-left-width: 3px;
+  padding-left: 13px;
+  margin-bottom: 14px;
+}
+.career-track-stage {
+  padding: 16px 20px 18px;
+  background: #FAFBFD;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+.career-track-caption {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+.career-track-grid {
+  --career-gap: 10px;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--career-gap);
+  padding-top: 26px;
+  margin-top: 4px;
+}
+.career-track-grid::before,
+.career-track-grid::after {
+  content: "";
+  position: absolute;
+  left: calc((100% - 5 * var(--career-gap)) / 12);
+  right: calc((100% - 5 * var(--career-gap)) / 12);
+  top: 10px;
+  pointer-events: none;
+}
+.career-track-grid::before {
+  height: 2px;
+  background: var(--border-subtle);
+}
+.career-track-grid::after {
+  height: 0;
+  border-top: 2px dashed rgba(200, 22, 29, 0.65);
+}
+.career-track-node {
+  position: relative;
+  padding: 12px 10px;
+  background: var(--p-white);
+  border: 1px solid var(--border-subtle);
+  border-top: 2.5px solid var(--brand-primary);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.career-track-node:nth-child(even) {
+  border-top-color: var(--brand-gold);
+}
+.career-dot {
+  position: absolute;
+  left: 50%;
+  top: -22.5px;
+  transform: translateX(-50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--brand-primary);
+  z-index: 2;
+  pointer-events: none;
+}
+.career-track-node:nth-child(even) .career-dot {
+  background: var(--brand-gold);
+}
+.career-track-node:last-child .career-dot {
+  width: 12px;
+  height: 12px;
+  top: -23.5px;
+  background: var(--brand-deep);
+  border: 2px solid var(--brand-gold);
+}
+.career-track-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.4;
 }
 
 /* ==========================================================================
@@ -2349,12 +2396,20 @@ svg text { font-family: var(--font-sans); }
   .pillars-grid, .bottomline-grid, .cols-3, .spears-3col, .plan-grid {
     grid-template-columns: 1fr;
   }
-  .track-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .career-track-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-top: 0;
+  }
+  .career-track-grid::before,
+  .career-track-grid::after,
+  .career-dot {
+    display: none;
+  }
   .kpi-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .emp-stats-grid, .journey-grid, .matrix-4col, .trust-cards-4, .acct-matrix-4, .hub-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .chart-layout, .zone-layout, .split-2col, .dig-compare-grid, .radius-strip, .hub-drill-body, .exp-2x2, .brand-grid {
+  .chart-layout, .zone-layout, .split-2col, .dig-compare-grid, .radius-strip, .hub-drill-body, .exp-2x2 {
     grid-template-columns: 1fr;
   }
   .city-heat-grid, .city-heat-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -2375,6 +2430,19 @@ svg text { font-family: var(--font-sans); }
     grid-template-columns: 1fr;
   }
   .city-heat-grid, .city-heat-grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proof-strip {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .proof-brand {
+    border-right: 0;
+    padding-right: 0;
+  }
+  .proof-method {
+    display: block;
+    margin-left: 0;
+    margin-top: 4px;
+  }
 }
 
 /* ==========================================================================
@@ -2394,7 +2462,7 @@ svg text { font-family: var(--font-sans); }
     font-size: 12px !important;
     line-height: 1.55 !important;
   }
-  .sidenav, .topbar, .progress-bar, .seg-group, .brand-toggle-icon, .particle-dot {
+  .sidenav, .topbar, .progress-bar, .seg-group, .particle-dot {
     display: none !important;
   }
   .main-stage {
@@ -2426,9 +2494,6 @@ svg text { font-family: var(--font-sans); }
   .sub-block { margin-top: 22px !important; }
 
   /* 所有折叠/点击展开内容打印态全展开 */
-  .brand-card-detail {
-    display: block !important;
-  }
   .j-lever-panel {
     display: none !important;
   }
@@ -2456,6 +2521,8 @@ svg text { font-family: var(--font-sans); }
     min-height: auto !important;
     padding: 14px 16px !important;
     gap: 10px !important;
+    break-before: page !important;
+    page-break-before: always !important;
   }
   .sub-block:has(> .engine-stage) {
     break-inside: auto !important;
@@ -2506,7 +2573,7 @@ svg text { font-family: var(--font-sans); }
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
-  .pillar-card, .quote-box, .track-stage, .brand-card, .bottomline-card,
+  .pillar-card, .quote-box, .career-subblock, .career-track-stage, .proof-strip, .bottomline-card,
   .kpi-card, .panel-box, .signal-card, .employment-art, .emp-stat-card,
   .emp-anchor, .journey-stage, .engine-svg-box, .engine-svg-wrap,
   .engine-inspector, .fw-print-summary, .card-large, .matrix-card,
@@ -2515,6 +2582,47 @@ svg text { font-family: var(--font-sans); }
   .triforce-stage, .conference-art, .conf-step-card, .finale-banner, .plan-card, .plan-track-stage {
     break-inside: avoid !important;
     page-break-inside: avoid !important;
+  }
+  .career-subblock {
+    margin-bottom: 16px !important;
+    padding-bottom: 14px !important;
+  }
+  .career-heading {
+    font-size: 14.5px !important;
+    margin-bottom: 8px !important;
+  }
+  .career-track-stage {
+    padding: 10px 12px 12px !important;
+  }
+  .career-track-caption {
+    font-size: 10.5px !important;
+    margin-bottom: 4px !important;
+  }
+  .career-track-node {
+    padding: 7px 6px !important;
+  }
+  .career-track-title {
+    font-size: 11px !important;
+  }
+  .proof-strip {
+    margin-top: 10px !important;
+    padding: 8px 12px !important;
+    font-size: 11px !important;
+    gap: 6px 10px !important;
+    grid-template-columns: auto auto 1fr !important;
+  }
+  .proof-kicker {
+    font-size: 10px !important;
+  }
+  .proof-brand {
+    font-size: 11.5px !important;
+    padding-right: 10px !important;
+    border-right: 1px solid #DCE0E7 !important;
+  }
+  .proof-method {
+    display: inline !important;
+    margin-left: 6px !important;
+    margin-top: 0 !important;
   }
   .plan-track-stage {
     height: 108px !important;
@@ -2554,7 +2662,28 @@ svg text { font-family: var(--font-sans); }
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
     gap: 12px !important;
   }
-  .track-grid { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; gap: 8px !important; }
+  .career-track-grid {
+    --career-gap: 6px;
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    padding-top: 22px !important;
+  }
+  .career-track-grid::before,
+  .career-track-grid::after {
+    display: block !important;
+    top: 9px !important;
+  }
+  .career-dot {
+    display: block !important;
+    width: 8px !important;
+    height: 8px !important;
+    top: -18.5px !important;
+  }
+  .career-track-node:last-child .career-dot {
+    width: 10px !important;
+    height: 10px !important;
+    top: -19.5px !important;
+  }
   .kpi-strip { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; gap: 10px !important; }
   .emp-stats-grid, .journey-grid, .matrix-4col {
     grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
@@ -2600,12 +2729,26 @@ svg text { font-family: var(--font-sans); }
     line-height: 1.48;
     margin: 0 0 4px;
   }
-  .split-2col, .exp-2x2, .brand-grid {
+  .split-2col, .exp-2x2 {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 12px !important;
   }
-  .employment-art img, .compare-hero-art img, .triforce-art img {
+  .employment-art img, .compare-hero-art img {
     max-height: 250px !important;
+  }
+  .triforce-stage {
+    padding: 16px 20px !important;
+    margin-top: 14px !important;
+  }
+  .triforce-art {
+    padding: 10px 14px !important;
+    margin-bottom: 12px !important;
+  }
+  .triforce-art img {
+    max-height: 205px !important;
+  }
+  .tri-card {
+    padding: 14px 16px !important;
   }
   #trendChartHost svg { max-height: 195px !important; width: 100% !important; height: auto !important; }
   .chart-readout { padding: 6px 10px !important; margin: 6px 0 !important; font-size: 11px !important; }
@@ -2617,7 +2760,7 @@ svg text { font-family: var(--font-sans); }
 <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
 
 <!-- ========================================================================
-     左侧极窄竖条点状流程线（52px · 7 节点圆点 · 默认无文字）
+     左侧极窄竖条点状流程线（52px · 6 节点圆点 · 默认无文字）
      ======================================================================== -->
 <aside class="sidenav" id="sidenav" aria-label="章节流程导航">
   <nav class="rail-nav" aria-label="汇报目录">
@@ -2627,29 +2770,25 @@ svg text { font-family: var(--font-sans); }
       <span class="nav-dot" aria-hidden="true"></span>
       <span class="nav-tooltip" role="tooltip">封面总纲</span>
     </button>
-    <button type="button" class="nav-btn" data-target="ch1" data-index="1" aria-label="一、照镜子，看自己来时的路">
+    <button type="button" class="nav-btn" data-target="ch1" data-index="1" aria-label="一、行业现状与决策路径">
       <span class="nav-dot" aria-hidden="true"></span>
-      <span class="nav-tooltip" role="tooltip">一、照镜子，看自己来时的路</span>
+      <span class="nav-tooltip" role="tooltip">一、行业现状与决策路径</span>
     </button>
-    <button type="button" class="nav-btn" data-target="ch2" data-index="2" aria-label="二、行业现状与决策路径">
+    <button type="button" class="nav-btn" data-target="ch2" data-index="2" aria-label="二、正规军全链路增长">
       <span class="nav-dot" aria-hidden="true"></span>
-      <span class="nav-tooltip" role="tooltip">二、行业现状与决策路径</span>
+      <span class="nav-tooltip" role="tooltip">二、正规军全链路增长</span>
     </button>
-    <button type="button" class="nav-btn" data-target="ch3" data-index="3" aria-label="三、正规军全链路增长">
+    <button type="button" class="nav-btn" data-target="ch3" data-index="3" aria-label="三、土八路与后置会销">
       <span class="nav-dot" aria-hidden="true"></span>
-      <span class="nav-tooltip" role="tooltip">三、正规军全链路增长</span>
+      <span class="nav-tooltip" role="tooltip">三、土八路与后置会销</span>
     </button>
-    <button type="button" class="nav-btn" data-target="ch4" data-index="4" aria-label="四、土八路与后置会销">
+    <button type="button" class="nav-btn" data-target="ch4" data-index="4" aria-label="四、明年开放区域">
       <span class="nav-dot" aria-hidden="true"></span>
-      <span class="nav-tooltip" role="tooltip">四、土八路与后置会销</span>
+      <span class="nav-tooltip" role="tooltip">四、明年开放区域</span>
     </button>
-    <button type="button" class="nav-btn" data-target="ch5" data-index="5" aria-label="五、明年开放区域">
+    <button type="button" class="nav-btn" data-target="ch5" data-index="5" aria-label="五、90 天执行方向">
       <span class="nav-dot" aria-hidden="true"></span>
-      <span class="nav-tooltip" role="tooltip">五、明年开放区域</span>
-    </button>
-    <button type="button" class="nav-btn" data-target="ch6" data-index="6" aria-label="六、90 天执行方向">
-      <span class="nav-dot" aria-hidden="true"></span>
-      <span class="nav-tooltip" role="tooltip">六、90 天执行方向</span>
+      <span class="nav-tooltip" role="tooltip">五、90 天执行方向</span>
     </button>
   </nav>
 </aside>
@@ -2658,7 +2797,7 @@ svg text { font-family: var(--font-sans); }
      顶部章节栏
      ======================================================================== -->
 <header class="topbar">
-  <div class="crumb-title" id="crumbTitle">天府烤卤招商体系与高质量发展规划汇报</div>
+  <div class="crumb-title" id="crumbTitle">天府烤卤招商体系与稳步发展规划汇报</div>
 </header>
 
 <!-- ========================================================================
@@ -2681,7 +2820,7 @@ svg text { font-family: var(--font-sans); }
         </div>
         <div class="cover-wedge-br" aria-hidden="true"></div>
         <div class="cover-inner">
-          <h1 class="cover-h1">天府烤卤招商体系与高质量发展规划汇报</h1>
+          <h1 class="cover-h1">天府烤卤招商体系与稳步发展规划汇报</h1>
           <div class="cover-theme-row">
             <span class="cover-slogan">稳扎稳打，量质平衡</span>
           </div>
@@ -2692,7 +2831,7 @@ svg text { font-family: var(--font-sans); }
         <div class="pillars-grid">
           <div class="pillar-card">
             <h3 class="pillar-title">承接工厂产能</h3>
-            <p class="pillar-desc">把现代化工厂的稳定产能，变成社区居民家门口开得稳、高频复购的常青门店。</p>
+            <p class="pillar-desc">把稳定的工厂产能，变成居民社区门口、活得久常复购的基建</p>
           </div>
           <div class="pillar-card">
             <h3 class="pillar-title">新店量质平衡</h3>
@@ -2705,123 +2844,21 @@ svg text { font-family: var(--font-sans); }
         </div>
 
         <blockquote class="quote-box cover-quote">
-          <p class="quote-text">「健康的加盟体系，总部应主要靠持续的商品流转赚钱，而不是靠一次性加盟费；公司和加盟商才真正绑在一条船上。」</p>
+          <p class="quote-text"><mark class="quote-hl">签约是加法，交付是乘法</mark>；我思考的扩张路径不是短期的一次性签约，而是引好商，落好位，开好店</p>
         </blockquote>
       </div>
     </section>
 
     <!-- ====================================================================
-         板块 1 · 一、照镜子，看自己来时的路
+         板块 1 · 一、行业现状与决策路径
          ==================================================================== -->
-    <section class="chapter" id="ch1" data-title="一、照镜子，看自己来时的路">
+    <section class="chapter" id="ch1" data-title="一、行业现状与决策路径">
       <div class="chapter-header">
         <svg class="slash-mark" viewBox="0 0 28 36" aria-hidden="true">
           <polygon points="0,3 9,3 14,33 5,33" fill="#C8161D"/>
           <polygon points="13,3 22,3 27,33 18,33" fill="#9E1016"/>
         </svg>
-        <h2 class="chapter-h2">一、照镜子，看自己来时的路</h2>
-      </div>
-
-      <!-- 极简 6 阶中文轨迹 -->
-      <div class="sub-block keep-with-first">
-        <h3 class="sub-heading">一线实战成长轨迹</h3>
-        <div class="track-stage">
-          <svg viewBox="0 0 1160 32" aria-hidden="true">
-            <line x1="48" y1="16" x2="1112" y2="16" stroke="#DCE0E7" stroke-width="3"/>
-            <line x1="48" y1="16" x2="1112" y2="16" stroke="#C8161D" stroke-width="3" stroke-dasharray="9 6" opacity="0.7"/>
-            <circle class="particle-dot" r="5" fill="#C8161D">
-              <animateMotion dur="5s" repeatCount="indefinite" path="M 48 16 L 1112 16"/>
-            </circle>
-            <circle cx="96" cy="16" r="6.5" fill="#C8161D"/>
-            <circle cx="289" cy="16" r="6.5" fill="#C89B3C"/>
-            <circle cx="482" cy="16" r="6.5" fill="#C8161D"/>
-            <circle cx="675" cy="16" r="6.5" fill="#C89B3C"/>
-            <circle cx="868" cy="16" r="6.5" fill="#C8161D"/>
-            <circle cx="1061" cy="16" r="7.5" fill="#9E1016" stroke="#C89B3C" stroke-width="2.5"/>
-          </svg>
-          <div class="track-grid">
-            <div class="track-node"><div class="track-title">餐饮科班出身</div></div>
-            <div class="track-node"><div class="track-title">门店督导</div></div>
-            <div class="track-node"><div class="track-title">标准化招商</div></div>
-            <div class="track-node"><div class="track-title">主动扛培训交付</div></div>
-            <div class="track-node"><div class="track-title">下沉主动招商</div></div>
-            <div class="track-node"><div class="track-title">老品牌全局换挡</div></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 四张克制品牌卡 -->
-      <div class="sub-block keep-with-first">
-        <h3 class="sub-heading gold">四段核心实战沉淀</h3>
-        <div class="brand-grid">
-          <button type="button" class="brand-card" aria-expanded="false">
-            <div class="brand-card-head">
-              <span class="brand-card-name">兵立王</span>
-              <span class="brand-toggle-icon" aria-hidden="true">+</span>
-            </div>
-            <p class="brand-card-summary">把被动坐等线索改造成主动出击的下沉招商与老商多店体系。</p>
-            <div class="brand-card-detail">核心方法：下沉市场主动拓店、四维选址审核与老商多店裂变闭环。</div>
-          </button>
-
-          <button type="button" class="brand-card" aria-expanded="false">
-            <div class="brand-card-head">
-              <span class="brand-card-name">莱得快 · 品牌修复</span>
-              <span class="brand-toggle-icon" aria-hidden="true">+</span>
-            </div>
-            <p class="brand-card-summary">收紧低效广告投放，以声誉修复与直播内容自产线索重塑转化效率。</p>
-            <div class="brand-card-detail">核心方法：老品牌声誉修复、直播自产精准线索与招拓费效重构。</div>
-          </button>
-
-          <button type="button" class="brand-card" aria-expanded="false">
-            <div class="brand-card-head">
-              <span class="brand-card-name">熊大爷</span>
-              <span class="brand-toggle-icon" aria-hidden="true">+</span>
-            </div>
-            <p class="brand-card-summary">从招商岗主动请缨转战培训与稽核，把门店交付底座搭扎实。</p>
-            <div class="brand-card-detail">核心方法：主动转岗扛交付、标准化课件沉淀与线上线下双轨稽核。</div>
-          </button>
-
-          <button type="button" class="brand-card" aria-expanded="false">
-            <div class="brand-card-head">
-              <span class="brand-card-name">汉少爷</span>
-              <span class="brand-toggle-icon" aria-hidden="true">+</span>
-            </div>
-            <p class="brand-card-summary">从零跑通轻小店单店盈利模型，以清晰账本快速切入主流商业体。</p>
-            <div class="brand-card-detail">核心方法：轻量化单店原型验证、月度利润核算与核心商业体铺排。</div>
-          </button>
-        </div>
-      </div>
-
-      <!-- 招商业务理解 -->
-      <div class="sub-block keep-with-first">
-        <h3 class="sub-heading">招商业务理解</h3>
-        <div class="bottomline-grid">
-          <div class="bottomline-card">
-            <h4 class="bottomline-title">扩张是加法，交付是乘法</h4>
-            <p class="bottomline-desc">签约开店只是起点，把审铺、开业和单店经营做好，规模才会产生正向滚雪球效应。</p>
-          </div>
-          <div class="bottomline-card">
-            <h4 class="bottomline-title">答案在一线，不在办公室</h4>
-            <p class="bottomline-desc">铺面好坏、动销真伪、老商卡点，必须扎进工厂和门店算清真实账本。</p>
-          </div>
-          <div class="bottomline-card">
-            <h4 class="bottomline-title">老商开二店，才是硬广告</h4>
-            <p class="bottomline-desc">老加盟商赚到钱并拿真金白银复投二店，比前端花大钱买流量更有说服力。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         板块 2 · 二、行业现状与决策路径
-         ==================================================================== -->
-    <section class="chapter" id="ch2" data-title="二、行业现状与决策路径">
-      <div class="chapter-header">
-        <svg class="slash-mark" viewBox="0 0 28 36" aria-hidden="true">
-          <polygon points="0,3 9,3 14,33 5,33" fill="#C8161D"/>
-          <polygon points="13,3 22,3 27,33 18,33" fill="#9E1016"/>
-        </svg>
-        <h2 class="chapter-h2">二、行业现状与决策路径</h2>
+        <h2 class="chapter-h2">一、行业现状与决策路径</h2>
       </div>
 
       <!-- 2.1 门店基本盘与换挡节奏 -->
@@ -3096,18 +3133,37 @@ svg text { font-family: var(--font-sans); }
     </section>
 
     <!-- ====================================================================
-         板块 3 · 三、正规军全链路增长
+         板块 2 · 二、正规军全链路增长
          ==================================================================== -->
-    <section class="chapter" id="ch3" data-title="三、正规军全链路增长">
+    <section class="chapter" id="ch2" data-title="二、正规军全链路增长">
       <div class="chapter-header">
         <svg class="slash-mark" viewBox="0 0 28 36" aria-hidden="true">
           <polygon points="0,3 9,3 14,33 5,33" fill="#C8161D"/>
           <polygon points="13,3 22,3 27,33 18,33" fill="#9E1016"/>
         </svg>
-        <h2 class="chapter-h2">三、正规军全链路增长</h2>
+        <h2 class="chapter-h2">二、正规军全链路增长</h2>
       </div>
 
-      <!-- 3.1 满屏级放大：全链路增长引擎总图 -->
+      <!-- 2.0 引子：招商业务理解 -->
+      <div class="sub-block keep-with-first">
+        <h3 class="sub-heading">招商业务理解</h3>
+        <div class="bottomline-grid">
+          <div class="bottomline-card">
+            <h4 class="bottomline-title">扩张是加法，交付是乘法</h4>
+            <p class="bottomline-desc">签约开店只是起点，把审铺、开业和单店经营做好，规模才会产生正向滚雪球效应。</p>
+          </div>
+          <div class="bottomline-card">
+            <h4 class="bottomline-title">答案在一线，不在办公室</h4>
+            <p class="bottomline-desc">铺面好坏、动销真伪、老商卡点，必须扎进工厂和门店算清真实账本。</p>
+          </div>
+          <div class="bottomline-card">
+            <h4 class="bottomline-title">老商开二店，才是硬广告</h4>
+            <p class="bottomline-desc">老加盟商赚到钱并拿真金白银复投二店，比前端花大钱买流量更有说服力。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2.1 满屏级放大：全链路增长引擎总图 -->
       <div class="sub-block keep-with-first">
         <div class="engine-stage">
           <div class="engine-toolbar">
@@ -3463,6 +3519,12 @@ svg text { font-family: var(--font-sans); }
         <div class="boost-strip">
           <strong>付费助推配合：</strong>跑出高互动的优质短视频，叠加<strong>本地推与原生表单</strong>直接收资；高价值工厂与老商背书视频投放 <strong>DOU+</strong>，持续放大搜索与信任权重。
         </div>
+
+        <div class="proof-strip">
+          <span class="proof-kicker">实战印证</span>
+          <span class="proof-brand">莱得快 · 品牌修复</span>
+          <span class="proof-body">收紧低效广告投放，以声誉修复与直播内容自产线索重塑转化效率。<span class="proof-method"><strong>核心方法：</strong>老品牌声誉修复、直播自产精准线索与招拓费效重构。</span></span>
+        </div>
       </div>
 
       <!-- 3.2.2 销售三大硬能力 -->
@@ -3543,6 +3605,12 @@ svg text { font-family: var(--font-sans); }
         <blockquote class="quote-box">
           <p class="quote-text">「好位置是正向经营的开关，不以签约为终点，而以落好位为终点。」</p>
         </blockquote>
+
+        <div class="proof-strip">
+          <span class="proof-kicker">实战印证</span>
+          <span class="proof-brand">熊大爷</span>
+          <span class="proof-body">从招商岗主动请缨转战培训与稽核，把门店交付底座搭扎实。<span class="proof-method"><strong>核心方法：</strong>主动转岗扛交付、标准化课件沉淀与线上线下双轨稽核。</span></span>
+        </div>
       </div>
 
       <!-- 3.2.4 老商复开双轮驱动 -->
@@ -3581,19 +3649,25 @@ svg text { font-family: var(--font-sans); }
             <text x="796" y="92" text-anchor="middle" font-size="15" fill="#808792">防回本后闲钱外流跨行或大额消费</text>
           </svg>
         </div>
+
+        <div class="proof-strip">
+          <span class="proof-kicker">实战印证</span>
+          <span class="proof-brand">兵立王</span>
+          <span class="proof-body">把被动坐等线索改造成主动出击的下沉招商与老商多店体系。<span class="proof-method"><strong>核心方法：</strong>下沉市场主动拓店、四维选址审核与老商多店裂变闭环。</span></span>
+        </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         板块 4 · 四、土八路与后置会销（两大独立大屏舞台）
+         板块 3 · 三、土八路与后置会销（两大独立大屏舞台）
          ==================================================================== -->
-    <section class="chapter" id="ch4" data-title="四、土八路与后置会销">
+    <section class="chapter" id="ch3" data-title="三、土八路与后置会销">
       <div class="chapter-header">
         <svg class="slash-mark" viewBox="0 0 28 36" aria-hidden="true">
           <polygon points="0,3 9,3 14,33 5,33" fill="#C8161D"/>
           <polygon points="13,3 22,3 27,33 18,33" fill="#9E1016"/>
         </svg>
-        <h2 class="chapter-h2">四、土八路与后置会销</h2>
+        <h2 class="chapter-h2">三、土八路与后置会销</h2>
       </div>
 
       <!-- 大板块上篇 · 土八路奇袭 -->
@@ -3667,6 +3741,12 @@ svg text { font-family: var(--font-sans); }
               <p>串联本地快消品经销商及其天天跑店的一线业务员，借熟人高信任关系水下推介，成店即给激励。</p>
             </div>
           </div>
+
+          <div class="proof-strip">
+            <span class="proof-kicker">实战印证</span>
+            <span class="proof-brand">汉少爷</span>
+            <span class="proof-body">从零跑通轻小店单店盈利模型，以清晰账本快速切入主流商业体。<span class="proof-method"><strong>核心方法：</strong>轻量化单店原型验证、月度利润核算与核心商业体铺排。</span></span>
+          </div>
         </div>
       </div>
 
@@ -3714,15 +3794,15 @@ svg text { font-family: var(--font-sans); }
     </section>
 
     <!-- ====================================================================
-         板块 5 · 五、明年开放区域（冷链 300 / 500 公里 + 四大区域供应支撑点下钻）
+         板块 4 · 四、明年开放区域（冷链 300 / 500 公里 + 四大区域供应支撑点下钻）
          ==================================================================== -->
-    <section class="chapter" id="ch5" data-title="五、明年开放区域">
+    <section class="chapter" id="ch4" data-title="四、明年开放区域">
       <div class="chapter-header">
         <svg class="slash-mark" viewBox="0 0 28 36" aria-hidden="true">
           <polygon points="0,3 9,3 14,33 5,33" fill="#C8161D"/>
           <polygon points="13,3 22,3 27,33 18,33" fill="#9E1016"/>
         </svg>
-        <h2 class="chapter-h2">五、明年开放区域</h2>
+        <h2 class="chapter-h2">四、明年开放区域</h2>
       </div>
 
       <div class="sub-block keep-with-first">
@@ -3871,15 +3951,31 @@ svg text { font-family: var(--font-sans); }
     </section>
 
     <!-- ====================================================================
-         板块 6 · 六、90 天执行方向
+         板块 5 · 五、90 天执行方向
          ==================================================================== -->
-    <section class="chapter" id="ch6" data-title="六、90 天执行方向">
+    <section class="chapter" id="ch5" data-title="五、90 天执行方向">
       <div class="chapter-header">
         <svg class="slash-mark" viewBox="0 0 28 36" aria-hidden="true">
           <polygon points="0,3 9,3 14,33 5,33" fill="#C8161D"/>
           <polygon points="13,3 22,3 27,33 18,33" fill="#9E1016"/>
         </svg>
-        <h2 class="chapter-h2">六、90 天执行方向</h2>
+        <h2 class="chapter-h2">五、90 天执行方向</h2>
+      </div>
+
+      <!-- 轻量子区块：从一线到管理 · 职业成长轨迹 -->
+      <div class="sub-block career-subblock keep-with-first">
+        <h3 class="sub-heading career-heading">从一线到管理</h3>
+        <div class="career-track-stage">
+          <div class="career-track-caption">职业成长轨迹</div>
+          <div class="career-track-grid">
+            <div class="career-track-node"><span class="career-dot" aria-hidden="true"></span><div class="career-track-title">科班出身（烹饪专业）</div></div>
+            <div class="career-track-node"><span class="career-dot" aria-hidden="true"></span><div class="career-track-title">门店运营</div></div>
+            <div class="career-track-node"><span class="career-dot" aria-hidden="true"></span><div class="career-track-title">标准化招商</div></div>
+            <div class="career-track-node"><span class="career-dot" aria-hidden="true"></span><div class="career-track-title">培训与稽核</div></div>
+            <div class="career-track-node"><span class="career-dot" aria-hidden="true"></span><div class="career-track-title">获客营销与招商搭建</div></div>
+            <div class="career-track-node"><span class="career-dot" aria-hidden="true"></span><div class="career-track-title">多品牌扩张管理</div></div>
+          </div>
+        </div>
       </div>
 
       <div class="sub-block keep-with-first">
@@ -3940,7 +4036,7 @@ svg text { font-family: var(--font-sans); }
         </div>
       </div>
 
-      <div class="doc-footer">天府烤卤招商体系与高质量发展规划汇报 · 稳扎稳打，量质平衡</div>
+      <div class="doc-footer">天府烤卤招商体系与稳步发展规划汇报 · 稳扎稳打，量质平衡</div>
     </section>
 
   </div>
@@ -3957,7 +4053,7 @@ svg text { font-family: var(--font-sans); }
   var navButtons = Array.prototype.slice.call(document.querySelectorAll('.nav-btn'));
   var railLineFill = document.getElementById('railLineFill');
   var crumbTitle = document.getElementById('crumbTitle');
-  var ch6AutoTrigger = null;
+  var ch5AutoTrigger = null;
 
   function setActiveNav(id) {
     var activeIdx = 0;
@@ -4012,8 +4108,8 @@ svg text { font-family: var(--font-sans); }
       if (target) {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         setActiveNav(id);
-        if (id === 'ch6' && typeof ch6AutoTrigger === 'function') {
-          ch6AutoTrigger(true);
+        if (id === 'ch5' && typeof ch5AutoTrigger === 'function') {
+          ch5AutoTrigger(true);
         }
       }
     });
@@ -4041,21 +4137,7 @@ svg text { font-family: var(--font-sans); }
   syncNavByScroll();
 
   /* ------------------------------------------------------------------------
-     3. 第一章：四张克制品牌卡点击展开一句口述主题
-     ------------------------------------------------------------------------ */
-  document.querySelectorAll('.brand-card').forEach(function (card) {
-    card.addEventListener('click', function () {
-      var expanded = card.getAttribute('aria-expanded') === 'true';
-      card.setAttribute('aria-expanded', String(!expanded));
-      var icon = card.querySelector('.brand-toggle-icon');
-      if (icon) {
-        icon.textContent = !expanded ? '−' : '+';
-      }
-    });
-  });
-
-  /* ------------------------------------------------------------------------
-     4. 第二章：2022–2026 开关店与存量趋势图（白字入红柱 + 金边白底浮标 0 重叠）
+     2. 第一章：2022–2026 开关店与存量趋势图（白字入红柱 + 金边白底浮标 0 重叠）
      ------------------------------------------------------------------------ */
   var trendData = [
     { year: '2022', open: 108, close: 19, stock: 377, net: '+89' },
@@ -4159,7 +4241,7 @@ svg text { font-family: var(--font-sans); }
   renderTrendChart('all');
 
   /* ------------------------------------------------------------------------
-     5. 第二章 2.4：投资者决策路径交互与流光推进
+     3. 第一章：投资者决策路径交互与流光推进
      ------------------------------------------------------------------------ */
   var journeyLevers = {
     '1': {
@@ -4205,7 +4287,7 @@ svg text { font-family: var(--font-sans); }
   });
 
   /* ------------------------------------------------------------------------
-     6. 第三章：满屏增长引擎总图节点交互与双视图切换
+     4. 第二章：满屏增长引擎总图节点交互与双视图切换
      ------------------------------------------------------------------------ */
   var engineMeta = {
     hub: {
@@ -4310,7 +4392,7 @@ svg text { font-family: var(--font-sans); }
   });
 
   /* ------------------------------------------------------------------------
-     6. 第五章：四大供应支撑点与明年落城下钻交互
+     5. 第四章：四大供应支撑点与明年落城下钻交互
      ------------------------------------------------------------------------ */
   var hubData = {
     southwest: {
@@ -4441,7 +4523,7 @@ svg text { font-family: var(--font-sans); }
   renderHub('southwest', false);
 
   /* ------------------------------------------------------------------------
-     8. 第五章：五维审铺底线自查器
+     6. 第四章：五维审铺底线自查器
      ------------------------------------------------------------------------ */
   var siteGrid = document.getElementById('siteGrid');
   var siteStatus = document.getElementById('siteStatus');
@@ -4478,7 +4560,7 @@ svg text { font-family: var(--font-sans); }
   });
   updateSiteCheck();
   /* ------------------------------------------------------------------------
-     8. 第六章：90 天「嘎小哥」推进轨道交互（进入视野自动跑至第 3 阶段并支持点选）
+     7. 第五章：90 天「嘎小哥」推进轨道交互（进入视野自动跑至第 3 阶段并支持点选）
      ------------------------------------------------------------------------ */
   var planTrackStage = document.getElementById('planTrackStage');
   var planRunner = document.getElementById('mascotRunner');
@@ -4591,7 +4673,7 @@ svg text { font-family: var(--font-sans); }
       moveMascotTo(0, false);
     }
 
-    ch6AutoTrigger = function (fromNavClick) {
+    ch5AutoTrigger = function (fromNavClick) {
       if (reduceMotion) {
         moveMascotTo(2, false);
         return;
